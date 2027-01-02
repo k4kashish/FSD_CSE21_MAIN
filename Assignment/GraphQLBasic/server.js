@@ -6,7 +6,7 @@ const app = express();
 
 const students = [
     { id: 1, name: 'Amit', age: 20 },
-    { id: 2, name: 'Riya', age: 21 },
+    { id: 2, name: 'Riya', age: 20 },
     { id: 3, name: 'Rahul', age: 22 }
 ];
 
